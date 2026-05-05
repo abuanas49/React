@@ -22,7 +22,7 @@ function Dashboard() {
         <div className="header">
           <div>
             <h1>Dashboard</h1>
-            <p>Disrep Meters Installation Overview</p>
+            <p>Disrep Meters Installation Overviews</p>
           </div>
 
           <div className="buttons">
